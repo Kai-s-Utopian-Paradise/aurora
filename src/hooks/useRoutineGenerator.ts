@@ -1,4 +1,4 @@
-import { useState, useCallback } from 'react';
+import { useState, useCallback, useMemo } from 'react';
 import { Routine, RoutineConfig } from '../types/routine';
 import RoutineGenerator from '../services/RoutineGenerator';
 
@@ -11,7 +11,10 @@ export function useRoutineGenerator(props?: UseRoutineGeneratorProps) {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  const generator = new RoutineGenerator(props?.config);
+  const configKey = JSON.stringify(props?.config ?? {});
+  // Rebuild the generator only when the config actually changes
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const generator = useMemo(() => new RoutineGenerator(props?.config), [configKey]);
 
   /**
    * Generate routine for a specific date

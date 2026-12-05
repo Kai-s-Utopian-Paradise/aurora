@@ -1,4 +1,5 @@
 import '@/styles/globals.css';
+import '@/styles/RoutineGenerator.css';
 import type { AppProps } from 'next/app';
 import Head from 'next/head';
 import Link from 'next/link';

@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import useRoutineGenerator from '../hooks/useRoutineGenerator';
 import RoutineFormatter from '../services/RoutineFormatter';
-import '../styles/RoutineGenerator.css';
 
 export interface RoutineGeneratorComponentProps {
   date?: Date;

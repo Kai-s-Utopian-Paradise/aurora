@@ -1,7 +1,7 @@
 import { Routine, RoutineConfig } from '../types/routine';
-import { getAstrologyForDate } from './astrology';
-import { getColorForDate } from './colors';
-import { getAffirmationForDate, getChallengeForDate, getLuckyDirectionForDate } from './daily-elements';
+import { getAstrologyForDate } from '../data/astrology';
+import { getColorForDate } from '../data/colors';
+import { getAffirmationForDate, getChallengeForDate, getLuckyDirectionForDate } from '../data/daily-elements';
 
 export class RoutineGenerator {
   private config: RoutineConfig;

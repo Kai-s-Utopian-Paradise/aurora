@@ -1,79 +1,57 @@
-# ✨ Kai King — maker of mood & code
+# Project Aurora — underwear for moods
 
-> I craft experiences that feel like a quiet room lit by velvet light — thoughtful, tactile, and a little dangerous.  
-> I build products, personas, and rituals that people remember.
+A mood-driven underwear that listens. Aurora translates how you feel into curated underwear suggestions and small self-care rituals — quiet, tactile, and a little dangerous.
 
----
+## Why Aurora
+Underwear hold memory. Aurora turns ambient inputs (weather, calendar, mood, listening history) into underwear and rituals that help you show up intentionally.
 
-## Who I am
-A creative technologist and expressive designer who blends emotional presence with rigorous craft. I move between design systems, product code, and ritualized creative practices — turning intention into interface.
+## Features
+- Mood → Underwear mapping with weight for comfort / boldness
+- Daily ritual suggestions (music, scent, micro-ritual)
+- Saved looks, tags, and adaptive recommendations
+- Lightweight client (React/Next) with a small, composable design system
 
-- Role: Senior Product Designer • Frontend Engineer • Creative Director
-- Location: Classified
-- Pronouns: he/him/his
+## Tech stack
+- Frontend: React + Next.js, Tailwind CSS
+- Data: local-first, optional sync, simple JSON store
+- Design: Figma (design tokens & motion)
+- Deploy: Vercel (preview + production)
 
----
+## Pages
+- `/` — landing page
+- `/routine` — Daily Ritual: underwear color, lucky number, mood and energy meters, affirmation, challenge and lucky direction for any date, with text/HTML export
+- `/ai` — Aurora AI mood assistant
 
-## What I do
-I design with feeling and ship with discipline. My work lives at the intersection of:
-- Human-centered interaction design
-- Accessible, high-performance frontends
-- Brand storytelling and visual systems
-- Ritualized creative processes (daily sketches, curated playlists, mood boards)
+## Getting started
+Requires Node.js 20+.
 
----
+```bash
+git clone https://github.com/Kai-s-Utopian-Paradise/aurora
+cd aurora
+npm install
+npm run dev
+```
+Open http://localhost:3000
 
-## Top skills
-- Design: Interaction Design, Visual Systems, Prototyping, Motion
-- Frontend: HTML5, CSS3 / Tailwind, JavaScript (ES6+), React / Next.js
-- Tools: Figma, Framer, Storybook, Vercel, Git
-- Soft skills: Creative direction, emotional UX, collaborative facilitation
+## Scripts
+- `npm run dev` — local dev server
+- `npm run lint` — ESLint (next/core-web-vitals)
+- `npx tsc --noEmit` — type-check
+- `npm run build` / `npm start` — production build and serve
 
----
+CI runs lint, type-check and build on every push and PR to `main`.
 
-## Featured projects
-> A few highlights — concise, resonant, and chosen for craft.
+Creator profile notes that used to live in this README are in [PROFILE.md](PROFILE.md).
 
-- **Project Aurora** — A mood-driven underwear app that translates feelings into curated underwear suggestions and self-care rituals. (link: github.com/EmperorKaiDaGodKing/aurora)
-- **Velvet Docs** — Design system + component library for warm, tactile interfaces; accessible tokens, expressive motion. (link: github.com/EmperorKaiDaGodKing/velvet-docs)
-- **RitualPlayer** — Mini audio player for focus rituals with shaped soundscapes and micro-interactions. (link: github.com/EmperorKaiDaGodKing/ritualplayer)
+## Project roadmap (short)
+- MVP: mood tagging, underwear builder, save/recall
+- v0.2: ritual audio snippets + timer
+- v1: social sharing + curated collections
 
-(Replace these with your favorite repos & short descriptions.)
+## Contributing
+Want to play? Open an issue, sketch a flow, or submit a PR. I love small, focused contributions — mood boards, micro-interactions, or a single accessible component.
 
----
+## License
+MIT — feel free to remix and riff.
 
-## My process (short)
-1. Listen — ambient research, interviews, quiet observation.  
-2. Sketch — low-fi, fast, tactile iterations.  
-3. Prototype — test motion, accessibility, and delight.  
-4. Ship — elegant, documented, and reusable.
-
-Rituals I hold dear: morning design sprints, 20-minute focus sessions, and a slow, late-night commit.
-
----
-
-## How I work with collaborators
-- I value clarity and emotional honesty.
-- I prefer asynchronous work + one weekly sync.
-- I write clear issues, paired with prototypes and acceptance criteria.
-
-Looking to collaborate? Tell me your intention first — mood, timeline, and the feeling you want to leave behind.
-
----
-
-## Contact & socials
-Find me where I show work and write about process:
-
-- Email: kiddfcknfame@gmail.com  
-- All My Links: @BlkMaleThonger8 (https://allmylinks.com/blkmalethonger8)  
-- Gravatar: Kai Da God King (https://gravatar/kiddfcknfame)  
-- GitHub: https://github.com/EmperorKaiDaGodKing
-
----
-
-## Want this README tailored to you?
-I can make this intimate, professional, or wildly theatrical — your choice. I’ll also generate badges, repo links, and a short bio blurb optimized for search.
-
----
-
-Made with a little ritual and a lot of intent. — Kai King
+Made with ritual and intention. — Kai King

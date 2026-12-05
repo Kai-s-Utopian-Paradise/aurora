@@ -22,6 +22,11 @@ export default function Home() {
               Start the AI assistant
             </a>
           </Link>
+          <Link href="/routine">
+            <a style={{marginLeft: 12, padding: '12px 18px', border: '1px solid #8b5cf6', color: '#c4b5fd', borderRadius: 8, textDecoration: 'none'}}>
+              Today&apos;s ritual
+            </a>
+          </Link>
         </section>
       </main>
     </>

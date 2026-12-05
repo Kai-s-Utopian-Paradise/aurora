@@ -5,10 +5,9 @@ type NavLink = { href: string; label: string };
 
 const NAV: NavLink[] = [
   { href: '/', label: 'Home' },
-  { href: '/features', label: 'Features' },
-  { href: '/gallery', label: 'Gallery' },
+  { href: '/routine', label: 'Daily Ritual' },
   { href: '/ai', label: 'Aurora AI' },
-  { href: 'https://github.com/EmperorKaiDaGodKing/aurora', label: 'GitHub' },
+  { href: 'https://github.com/Kai-s-Utopian-Paradise/aurora', label: 'GitHub' },
 ];
 
 export default function Header({ title = 'Aurora' }: { title?: string }) {
@@ -43,8 +42,8 @@ export default function Header({ title = 'Aurora' }: { title?: string }) {
               </Link>
             ))}
 
-            <Link href="/quiz">
-              <a className="btn-primary ml-2">Start the mood quiz</a>
+            <Link href="/ai">
+              <a className="btn-primary ml-2">Talk to Aurora AI</a>
             </Link>
           </div>
 
@@ -77,8 +76,8 @@ export default function Header({ title = 'Aurora' }: { title?: string }) {
                 </a>
               </Link>
             ))}
-            <Link href="/quiz">
-              <a className="btn-primary w-full text-center">Start the mood quiz</a>
+            <Link href="/ai">
+              <a className="btn-primary w-full text-center">Talk to Aurora AI</a>
             </Link>
           </div>
         </div>
